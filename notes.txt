@@ -1,0 +1,2 @@
+append-test-from-shell
+Number of cups that Al Ahly wins is 155
